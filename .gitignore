@@ -1,0 +1,4 @@
+results/
+*_artexhunt_*.json
+*_artexhunt_*.csv
+.DS_Store
