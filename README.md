@@ -133,15 +133,6 @@ pwsh ./ARTEX-Hunt.ps1 -LogPath ./WEB01-logs -ProcessEventsCsv ./WEB01-process-ev
 - Does not send any network request, test payload or exploit.
 - Indicators come from public reports; ARTEX markers and user agents change. **No finding does not prove a server is clean.**
 
-## 🧪 Tests
-
-```powershell
-pwsh ./tests/run-tests.ps1     # PowerShell 7, any OS
-powershell .\tests\run-tests.ps1   # Windows PowerShell 5.1
-```
-
-143 tests cover patch decisions, every command rule, sequence rules and thresholds, secrets inventory (and that no value leaks into output), W3C / combined / gzip log parsing, scan-burst detection, verdicts and end-to-end runs. Fixtures are synthetic and contain no exploit code or real secrets.
-
 ## 📚 Sources
 
 - Microsoft Threat Intelligence, 11 Dec 2026: *Critical ASP.NET and IIS vulnerabilities: exploitation, mitigation and Microsoft Defender guidance*
